@@ -1,5 +1,7 @@
 # Introduction to GitHub
 
+I'm learning GitHub with MLH Global Hack Week: Open Source Week!
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey vincent-ai-labs!
